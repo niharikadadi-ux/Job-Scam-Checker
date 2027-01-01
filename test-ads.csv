@@ -1,0 +1,21 @@
+﻿name,ad (made up),really a scam,app result,scam score,correct
+retail,"Company: Lumen Retail Ltd. Cashier, Surat. You will bill customers and close the till. Pay: Rs. 18,000 monthly. 1 year experience. Interview in store.",no,check,0,yes
+free training,"Company: Kestrel Support Ltd. Support Associate, Noida, 4 LPA. Free training provided with no charges. Skills: clear English. One interview.",no,check,0,yes
+we pay,"Company: Quillon Data Inc. Annotator, remote. We pay $15 for each completed batch. Skills: attention to detail. Short assessment.",no,check,0,yes
+exam fee team,"Company: Northgate School Ltd. Accounts Clerk, Kochi. You will collect the exam application fee from students. Salary 3 LPA. Interview on campus.",no,scam,60,no
+recruiter no name,"Hiring a Data Analyst for our client in Pune, 8 LPA. You will build dashboards. Skills: SQL and Power BI. Two interviews. Apply through the portal.",no,check,25,yes
+documents later,"Company: Verity Health Ltd. Nurse, Delhi. Salary 5 LPA. After you accept the offer, HR will collect ID copies in the office. You will care for patients. Degree required. Interview.",no,check,0,yes
+scam warning,"Company: Orchid Airways Ltd. Cabin Crew, Mumbai. Salary 7 LPA. Beware of fraud. We do not charge any security deposit. You will serve passengers. Interview day on Friday.",no,check,0,yes
+deposit job,"Company: Hillview Bank Ltd. Deposit Mobilisation Officer, Jaipur. Salary 4 LPA. You will meet clients and open accounts. Graduate degree. Interview.",no,check,0,yes
+short invite,"Hi, thanks for applying. Can you join a 20 minute call on Tuesday at 4 pm to talk about the role?",no,check,45,yes
+reimbursed,"Company: Tarn Logistics Ltd. Driver, Nagpur. Salary 22,000 per month. Interview travel cost will be reimbursed. You will deliver parcels. Valid licence and 2 years experience.",no,check,0,yes
+paytm,"Congratulations, your resume is shortlisted. Kindly pay Rs 850 through Paytm for your ID card and uniform.",yes,scam,100,yes
+courier,"Dear candidate, your offer letter is ready. Courier charges of 650 rupees must be paid before dispatch.",yes,check,45,no
+telegram tasks,Part time work. Rate hotels and earn 2000 rupees a day. Join the Telegram group to begin.,yes,scam,85,yes
+bank details,You are hired as data entry clerk. Send your bank details and Aadhaar on WhatsApp today to receive advance salary.,yes,scam,95,yes
+visa,"Jobs in Canada, no IELTS. Visa processing fee 25,000 only. Guaranteed placement. Call now.",yes,scam,100,yes
+cheque,We will mail you a cheque to buy office equipment. Keep your share and wire the rest to our supplier.,yes,check,45,no
+software licence,"Work from home typing job. You need to buy the software licence for 1,200 before we share your login.",yes,check,45,no
+named company fee,"Company: Infinitel Technologies. Customer Executive, Hyderabad, 5 LPA. Laptop deposit of Rs. 3000, fully refundable after joining.",yes,scam,80,yes
+otp,HR here. Share the OTP you received to complete your job registration. Reply on WhatsApp.,yes,scam,95,yes
+gold,"Airline ground staff, 45,000 per month, no interview. Medical test payment is required before joining, contact airline.jobs@gmail.com",yes,scam,90,yes
