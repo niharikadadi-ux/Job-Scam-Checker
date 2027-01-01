@@ -307,7 +307,7 @@ function domainsIn(t){const all=t.match(/(?:https?:\/\/|www\.|@)[a-z0-9-]+(?:\.[
 const plainName=n=>String(n||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').replace(/\b(pvt|private|ltd|limited|llp|llc|inc|incorporated|corp|corporation|gmbh|plc|the)\b/g,' ').replace(/\s+/g,' ').trim();
 async function getJSON(u){const c=new AbortController(),k=setTimeout(()=>c.abort(),12000);try{const r=await fetch(u,{signal:c.signal});if(r.status===404)return null;if(!r.ok)throw Error(r.status);return await r.json()}finally{clearTimeout(k)}}
 async function register(name){
-  const j=await getJSON('https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D='+encodeURIComponent(name)+'&page%5Bsize%5D=100');
+  const j=await getJSON('https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D='+encodeURIComponent(plainName(name))+'&page%5Bsize%5D=100');
   const e=(j?.data||[]).map(x=>x.attributes?.entity).filter(x=>x&&plainName(x.legalName?.name)===plainName(name));
   const x=e.find(y=>y.status==='ACTIVE')||e[0];
   return x?{name:x.legalName.name,place:[x.legalAddress?.city,x.legalAddress?.country].filter(Boolean).join(', '),since:(x.creationDate||'').slice(0,4),active:x.status==='ACTIVE'}:null;
